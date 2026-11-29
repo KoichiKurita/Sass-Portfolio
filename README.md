@@ -299,7 +299,6 @@ npm run dev     # http://localhost:5173/Sass-Portfolio/
 
 - 公開サイトに対する Lighthouse の定期測定の自動化（Lighthouse CI）
 - HTTP ヘッダーを設定できるホスティングへの移行（`frame-ancestors` などの CSP を使うため）
-- 他の制作物（Java の TaskManager など）の追加
 
 ---
 
