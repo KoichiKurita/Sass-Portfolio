@@ -51,7 +51,7 @@ test('Projects のカードが、すべて実在するリンク先を指して�
   await page.goto('./')
 
   const cards = page.locator('#projects .c-card')
-  await expect(cards).toHaveCount(8)
+  await expect(cards).toHaveCount(9)
 
   for (const href of await cards.evaluateAll((els) => els.map((el) => el.href))) {
     expect(href).toMatch(/^https:\/\/github\.com\/KoichiKurita\/|\/Sass-Portfolio\/task\/$/)
